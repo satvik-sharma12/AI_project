@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ai-interview-backend
+    env: node
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: GENAI_API_KEY
+        sync: false
+      - key: PORT
+        value: 10000
